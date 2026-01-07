@@ -146,16 +146,20 @@ Use AskUserQuestion to ask:
 ```
 Question: "Let's start by understanding what you mean by '{signal_name}' for {tenant}. What are you trying to detect?"
 
-Options (4 options, generated based on business context JSON):
+Options (4 options + "All of the above", generated based on business context JSON):
 1. [Scenario 1 based on tenant context]
 2. [Scenario 2 based on tenant context]
 3. [Scenario 3 based on tenant context]
 4. [Scenario 4 based on tenant context]
+5. All of the above
+   Description: Include all scenarios listed above
 
 Allow: multiSelect = true
 
 Header: "Signal Meaning"
 ```
+
+**Note:** When user selects "All of the above", treat it as if they selected options 1-4.
 
 **Example for "churn threat" + "Zenoti":**
 
@@ -171,6 +175,8 @@ Options:
    Description: Direct statements about ending relationship or not renewing
 4. Customers reporting declining usage or adoption issues
    Description: Staff not using system, low engagement across locations
+5. All of the above
+   Description: Include all scenarios listed above
 
 Allow multiSelect = true
 Header: "Signal Meaning"
@@ -244,13 +250,14 @@ Check off: ✓ detection_threshold
 #### **Component: reason_codes**
 
 Generate 8-12 tenant-specific reason options using the FULL business_context_json.
+**ALWAYS add "All of the above" as the last option.**
 
 Use AskUserQuestion:
 
 ```
 Question: "What are the different reasons why customers might show '{signal_name}'? Select all that apply."
 
-Options: [8-12 options generated from business context]
+Options: [8-12 options generated from business context + "All of the above"]
 
 Example for "churn threat" + "Zenoti":
 1. Product performance issues
@@ -277,10 +284,14 @@ Example for "churn threat" + "Zenoti":
     Description: Financial pressures forcing cost reduction
 12. Contract/pricing disputes
     Description: Issues with terms, billing, or pricing changes
+13. All of the above
+    Description: Include all reason codes listed above
 
 Header: "Churn Reasons"
 multiSelect: true
 ```
+
+**Note:** When user selects "All of the above", treat it as if they selected all reason codes (1-12 in this example).
 
 **After user selects, present back for confirmation:**
 
@@ -304,7 +315,7 @@ Use AskUserQuestion to clarify boundaries:
 ```
 Question: "To make detection accurate, which of these edge cases should we INCLUDE?"
 
-Options: [Context-specific scenarios that might be ambiguous]
+Options: [Context-specific scenarios that might be ambiguous + "All of the above" + "None of the above"]
 
 Example for "churn threat":
 1. Customer asks questions about cancellation process
@@ -313,12 +324,16 @@ Example for "churn threat":
    Description: Complaining about issues but still committed
 3. Customer mentions competitor casually in passing
    Description: Not evaluating, just mentioned in conversation
-4. None of the above should count
+4. All of the above
+   Description: Include all edge cases listed above
+5. None of the above should count
    Description: Only flag explicit churn statements
 
 Header: "Edge Cases"
 multiSelect: true
 ```
+
+**Note:** "All of the above" and "None of the above" are mutually exclusive. If user selects "All of the above", treat as selecting options 1-3.
 
 Update understanding of signal boundaries.
 
