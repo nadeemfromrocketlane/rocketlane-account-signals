@@ -131,9 +131,10 @@ When a signal is created, two files are generated in `.claude/skills/signal-dete
    - Production-grade detection rules
 
 2. **filter.md** - Applicability conditions including:
-   - Account conditions (ARR, region, CSAT, etc.)
-   - Project conditions (status, budget consumption, etc.)
-   - Exclusions
+   - **Primary filters:** Account-level conditions (ARR, region, CSAT, tier, etc.)
+   - **People filters:** CSM, Account Owner, users associated with accounts
+   - **Exclusions:** Internal accounts, specific customer types
+   - **Optional enrichments:** Project conditions, invoices, etc. (only if specified)
    - Plain language summary (for downstream agent to parse)
 
 ## Version History
@@ -143,6 +144,7 @@ When a signal is created, two files are generated in `.claude/skills/signal-dete
 - Clarifier as black box to signal generator
 - Skills fully decoupled and independent
 - Single point of orchestration control
+- Account-centric filter focus: Primary filters (accounts + people), optional enrichments (projects, invoices)
 
 ### v4.0.0
 - Rocketlane context capture via clarifier

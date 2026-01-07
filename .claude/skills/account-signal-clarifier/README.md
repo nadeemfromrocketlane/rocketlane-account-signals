@@ -120,10 +120,25 @@ Options:
 1. All accounts - No filtering
 2. By ARR value - Filter by revenue threshold
 3. By region - Filter by WorldRegion
+4. By CSAT score - Filter by customer satisfaction
 
-User: "By ARR value - only accounts over $100k"
+User: "By ARR value - only accounts over $100k, and also by region - AMER only"
 
-Clarifier: "Got it! Apply to accounts with ARR > $100k USD."
+Clarifier: "Got it! Now, should this apply to specific people?"
+
+Options:
+1. All CSMs
+2. Specific CSMs
+3. Specific Account Owners
+
+User: "All CSMs"
+
+Clarifier: "Perfect. Are there any other conditions? For example, project-level
+filters, invoice status, or other criteria?"
+
+User: "No, just account-level filters"
+
+Clarifier: "Got it! Apply to AMER accounts with ARR > $100k USD."
 
 [Clarifier completes, returns to account signal clarifier]
 
@@ -178,9 +193,10 @@ Two files are always generated:
 - Analysis steps for signal detection agents
 
 ### 2. filter.md
-- Account conditions (ARR, region, CSAT, etc.)
-- Project conditions (status, budget consumption, etc.)
-- Exclusions
+- **Primary filters:** Account-level conditions (ARR, region, CSAT, tier, etc.)
+- **People filters:** CSM, Account Owner, users associated with accounts
+- **Exclusions:** Internal accounts, specific customer types
+- **Optional enrichments:** Project conditions, invoices, etc. (only if specified)
 - Plain language summary (for downstream agent to parse)
 
 **Output Location:**

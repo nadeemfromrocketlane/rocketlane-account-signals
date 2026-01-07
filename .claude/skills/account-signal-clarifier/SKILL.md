@@ -74,15 +74,28 @@ The `rocketlane-clarifier-v3` skill gathers account/project filter conditions. T
 
 ## Apply To
 
-### Account Conditions
+### Primary Filters
+
+**Account-level:**
 - [e.g., AnnualRevenue > $100,000 USD]
 - [e.g., WorldRegion = AMER or EMEA]
+- [e.g., CustomerTier = Enterprise]
 
-### Project Conditions
-- [e.g., Has projects with status "On Hold"]
+**People:**
+- [e.g., CSM = John Smith]
+- [e.g., Account Owner = Jane Doe]
 
-### Exclusions
+**Exclusions:**
 - [e.g., Exclude internal accounts]
+
+### Optional Enrichments (if specified)
+
+**Projects:** [only if user specified project-based filters]
+- [e.g., Has 3+ projects with status "On Hold"]
+- [e.g., Has projects with budget > $1,000,000]
+
+**Other Entities:** [invoices, tasks, etc. - only if specified]
+- [e.g., Has open invoices]
 
 ## Plain Language Summary
 [Natural language summary of all conditions]
@@ -362,22 +375,30 @@ Once all signal definition items are gathered, generate TWO files:
 
 ## Apply To
 
-### Account Conditions
+### Primary Filters
+
+**Account-level:**
 - AnnualRevenue (ARR) > $100,000 USD
 - WorldRegion = AMER or EMEA
 - CsatRating < 4.0
 
-### Project Conditions
+**People:**
+- CSM = Sarah Johnson or Mike Chen
+
+**Exclusions:**
+- Exclude accounts where CustomerType = "Internal"
+
+### Optional Enrichments
+
+**Projects:**
 - Has at least 1 project with ProjectStatus = "On Hold"
 - OR has at least 1 project with PercentageBudgetConsumed > 90%
 
-### Exclusions
-- Exclude accounts where CustomerType = "Internal"
-
 ## Plain Language Summary
 Apply this signal to AMER and EMEA accounts with ARR over $100k USD
-that have low CSAT (below 4.0), AND either have a project on hold
-or a project that's consumed over 90% of budget. Exclude internal accounts.
+that have low CSAT (below 4.0) and are managed by CSM Sarah Johnson or Mike Chen.
+Additionally, prioritize accounts that have projects on hold or projects that have
+consumed over 90% of budget. Exclude internal accounts.
 ```
 
 **Example with no filters:**

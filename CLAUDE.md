@@ -18,13 +18,16 @@ First, use the `rocketlane-clarifier-v3` skill to gather account/project filter 
 
 Prompt the clarifier with:
 ```
-"I'm creating a '{signal_name}' signal. Help me clarify which Rocketlane
-accounts/projects this signal should apply to.
+"I'm creating a '{signal_name}' signal for account-level detection.
+Help me clarify which Rocketlane accounts this signal should apply to.
 
-Ask about:
-- Account filters (ARR thresholds, regions, tiers, CSAT scores)
-- Project filters (status, budget consumption, contract type)
-- Any exclusions (internal accounts, specific customer types)
+IMPORTANT: Account signals are account-centric. Focus your questions on:
+1. Account-level filters (ARR, region, CSAT, customer tier, account status)
+2. People filters (CSM, Account Owner, users associated with accounts)
+3. Exclusions (internal accounts, specific customer types)
+
+After gathering account and people filters, ask ONE optional catch-all question:
+'Are there any other conditions?' (for projects, invoices, or other entities)
 
 If the user says 'all accounts' or 'no filters', confirm and proceed."
 ```
