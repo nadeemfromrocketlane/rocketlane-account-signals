@@ -1,8 +1,8 @@
-# V4.1 Signal Generator (Agent-Orchestrated)
+# V4.1 Account Signal Clarifier (Agent-Orchestrated)
 
 ## Overview
 
-The V4.1 Signal Generator uses **agent-level orchestration** (via CLAUDE.md) for multi-skill workflows. The clarifier skill runs first to gather Rocketlane filter conditions, then this skill defines the signal through dynamic questioning. Outputs both SKILL.md and filter.md.
+The V4.1 Account Signal Clarifier uses **agent-level orchestration** (via CLAUDE.md) for multi-skill workflows. The rocketlane-clarifier skill runs first to gather Rocketlane filter conditions, then this skill clarifies and defines the signal through dynamic questioning. Outputs both SKILL.md and filter.md.
 
 ## Architecture
 
@@ -15,8 +15,8 @@ The V4.1 Signal Generator uses **agent-level orchestration** (via CLAUDE.md) for
            ┌────────────────┴────────────────┐
            ▼                                 ▼
 ┌─────────────────────┐           ┌─────────────────────────┐
-│ rocketlane-         │           │ 260107-v3-account-      │
-│ clarifier-v3        │ ────────► │ signal-generator        │
+│ rocketlane-         │           │ account-signal-         │
+│ clarifier-v3        │ ────────► │ clarifier               │
 │ (Black Box)         │  filter   │ (This Skill)            │
 │                     │  output   │                         │
 └─────────────────────┘           └─────────────────────────┘
@@ -26,7 +26,7 @@ The V4.1 Signal Generator uses **agent-level orchestration** (via CLAUDE.md) for
 
 | Feature | V4.0 | V4.1 (Agent-Orchestrated) |
 |---------|------|---------------------------|
-| **Orchestration** | Signal generator invokes clarifier | CLAUDE.md orchestrates both |
+| **Orchestration** | Account signal clarifier invokes rocketlane-clarifier | CLAUDE.md orchestrates both |
 | **Clarifier** | Invoked directly | Black box - only receives output |
 | **Coupling** | Skills know about each other | Skills are independent |
 | **Maintainability** | Update both skills if flow changes | Update CLAUDE.md only |
@@ -125,7 +125,7 @@ User: "By ARR value - only accounts over $100k"
 
 Clarifier: "Got it! Apply to accounts with ARR > $100k USD."
 
-[Clarifier completes, returns to signal generator]
+[Clarifier completes, returns to account signal clarifier]
 
 ═══ PHASE 1: SIGNAL DEFINITION ═══
 

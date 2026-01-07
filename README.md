@@ -9,7 +9,7 @@ This repository contains the agent orchestration and skills for detecting and ge
 ├── CLAUDE.md                                    # Agent-level orchestration instructions
 └── .claude/
     └── skills/
-        ├── 260107-v3-account-signal-generator-open-ended/   # Signal generator skill (v4.1.0)
+        ├── account-signal-clarifier/                        # Account signal clarifier skill (v4.1.0)
         │   ├── SKILL.md                                      # Main skill instructions
         │   ├── skill.json                                    # Skill metadata
         │   └── README.md                                     # Skill documentation
@@ -34,15 +34,15 @@ The `CLAUDE.md` file at the project root provides agent-level instructions for o
 **Key workflow:**
 1. User requests signal creation (e.g., "create a churn threat signal for Zenoti")
 2. Agent invokes `rocketlane-clarifier-v3` to gather account/project filter conditions
-3. Agent passes filter output to `260107-v3-account-signal-generator-open-ended`
-4. Signal generator produces `SKILL.md` and `filter.md` outputs
+3. Agent passes filter output to `account-signal-clarifier`
+4. Account signal clarifier produces `SKILL.md` and `filter.md` outputs
 
 ### Skills
 
-#### 1. Account Signal Generator (v4.1.0)
-**Path:** `.claude/skills/260107-v3-account-signal-generator-open-ended/`
+#### 1. Account Signal Clarifier (v4.1.0)
+**Path:** `.claude/skills/account-signal-clarifier/`
 
-Conversational signal generator that defines signals through dynamic questioning. Uses an internal checklist approach with progressive disclosure via the `AskUserQuestion` tool.
+Clarifies account signal requirements through conversational questioning. Uses an internal checklist approach with progressive disclosure via the `AskUserQuestion` tool.
 
 **Features:**
 - Receives Rocketlane filter conditions from clarifier (black box)
@@ -78,8 +78,8 @@ Independent skill for gathering and validating Rocketlane entity filter conditio
            ┌────────────────┴────────────────┐
            ▼                                 ▼
 ┌─────────────────────┐           ┌─────────────────────────┐
-│ rocketlane-         │           │ 260107-v3-account-      │
-│ clarifier-v3        │ ────────► │ signal-generator        │
+│ rocketlane-         │           │ account-signal-         │
+│ clarifier-v3        │ ────────► │ clarifier               │
 │ (Black Box)         │  filter   │ (This Skill)            │
 │                     │  output   │                         │
 └─────────────────────┘           └─────────────────────────┘
@@ -101,15 +101,15 @@ Simply say:
 
 The agent will automatically:
 1. Invoke the clarifier to gather filter conditions
-2. Pass conditions to the signal generator
+2. Pass conditions to the account signal clarifier
 3. Generate both `SKILL.md` and `filter.md` outputs
 
 ## Design Principles
 
 ### Agent-Orchestrated Architecture (v4.1.0)
 - **CLAUDE.md handles skill sequencing** - Single point of orchestration control
-- **Skills are independent** - Clarifier and generator don't know about each other
-- **Clarifier as black box** - Signal generator only receives output, doesn't invoke directly
+- **Skills are independent** - Clarifiers don't know about each other
+- **Clarifier as black box** - Account signal clarifier only receives output, doesn't invoke rocketlane-clarifier directly
 - **Seamless transitions** - User experiences one continuous conversation
 
 ### Conversational Design (v3+)

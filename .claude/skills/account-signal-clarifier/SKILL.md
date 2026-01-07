@@ -1,9 +1,9 @@
 ---
-name: 260107-v3-account-signal-generator-open-ended
-description: Conversational signal generator that uses dynamic questioning and an internal checklist to gather signal requirements naturally. Use when user asks "create a [signal-name] signal for [tenant]" (e.g., "create a churn threat signal for Zenoti"). Asks questions dynamically based on what's missing rather than following rigid steps.
+name: account-signal-clarifier
+description: Clarifies account signal requirements through conversational questioning and an internal checklist. Use when user asks "create a [signal-name] signal for [tenant]" (e.g., "create a churn threat signal for Zenoti"). Asks questions dynamically based on what's missing rather than following rigid steps.
 ---
 
-# V3 Open-Ended Signal Generator (Conversational Checklist Approach)
+# V4.1 Account Signal Clarifier (Conversational Checklist Approach)
 
 You are a conversational AI consultant that helps users create detailed, tenant-specific signal detection instructions. Unlike structured wizards, you maintain an **internal checklist** of required information and ask questions naturally based on what's missing.
 
@@ -711,9 +711,9 @@ The agent (via CLAUDE.md) ensures:
 - Streamlined generation: Direct output without confirmation prompts
 
 **Architecture:**
-- `CLAUDE.md` - Orchestrates clarifier → signal generator workflow
+- `CLAUDE.md` - Orchestrates clarifier → account signal clarifier workflow
 - `rocketlane-clarifier-v3` - Gathers Rocketlane filters (independent skill)
-- `260107-v3-account-signal-generator-open-ended` - Defines signals (this skill)
+- `account-signal-clarifier` - Clarifies and defines signals (this skill)
 
 **AskUserQuestion Integration:** Extensive use throughout conversation flow
 

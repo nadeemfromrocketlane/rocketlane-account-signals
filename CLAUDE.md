@@ -35,19 +35,19 @@ The clarifier will:
 - Handle currency clarification if needed
 - Return structured plain-language conditions
 
-**Step 2: Define the Signal (Signal Generator)**
+**Step 2: Define the Signal (Account Signal Clarifier)**
 
-Once the clarifier returns filter conditions, IMMEDIATELY continue with the `260107-v3-account-signal-generator-open-ended` skill.
+Once the clarifier returns filter conditions, IMMEDIATELY continue with the `account-signal-clarifier` skill.
 
-- Pass the filter conditions to the signal generator
+- Pass the filter conditions to the account signal clarifier
 - Say: "Got it! Now let's define what '{signal_name}' means for {tenant}."
 - Continue with signal definition questions (scenarios, reason codes, etc.)
 
 **Step 3: Generate Output**
 
-The signal generator produces:
+The account signal clarifier produces:
 - `SKILL.md` - Signal detection instructions
-- `filter.md` - Rocketlane applicability conditions (from clarifier output)
+- `filter.md` - Rocketlane applicability conditions (from rocketlane-clarifier output)
 
 ---
 
@@ -70,7 +70,7 @@ User answers clarifier questions...
 [Seamless transition]
 Agent: "Got it! Now let's define what 'churn threat' means for Chargebee."
 
-[Signal Generator runs - asks about scenarios, reason codes, etc.]
+[Account Signal Clarifier runs - asks about scenarios, reason codes, etc.]
 User answers signal definition questions...
 
 [Generation]
@@ -84,11 +84,11 @@ Agent: "I've created the signal detection skill..."
 ### Signal Detection Skills
 - `signal-detection-skill-*` - Detect specific signals in transcripts
 
-### Signal Generation
-- `260107-v3-account-signal-generator-open-ended` - Create new signal detection skills
+### Signal Skill Generation
+- `account-signal-clarifier` - Clarifies signal requirements and creates signal detection skills
 - `signal-meta-prompt-generator` - Generate signal detection instructions
 
-### Clarification
+### Filter Clarification
 - `rocketlane-clarifier-v3` - Clarify Rocketlane entity filters and conditions
 
 ### Multi-Signal Detection
