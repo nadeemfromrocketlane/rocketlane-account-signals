@@ -1,0 +1,1032 @@
+[
+  {
+    "fieldId": 1660316,
+    "fieldName": "Reason",
+    "fieldLabel": "Reason",
+    "fieldDefinition": "SINGLE_SELECT:TEXT",
+    "parentFieldName": "meta_data",
+    "objectType": "SIGNAL",
+    "objectSubType": "DEFAULT",
+    "description": "Reason for the signal occurrence",
+    "userCreated": false,
+    "customField": true,
+    "fieldOptions": {
+      "options": [
+        {
+          "label": "slowness with projects list",
+          "value": 79,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with task pane",
+          "value": 80,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "initial loading issues",
+          "value": 81,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with time entry page",
+          "value": 82,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with project plan board view",
+          "value": 83,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with all tasks",
+          "value": 84,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with timeline or gantt page",
+          "value": 85,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with resource management page",
+          "value": 86,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with dashboards",
+          "value": 87,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with reports",
+          "value": 88,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with home page",
+          "value": 89,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "page crash in projects",
+          "value": 90,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "project create taking too long",
+          "value": 91,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "document taking too long to load",
+          "value": 92,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with documents",
+          "value": 93,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "reports not loading",
+          "value": 94,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "slowness with kanban board",
+          "value": 95,
+          "active": true,
+          "configurationId": 31,
+          "configurationName": "Performance Concerns",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Product Performance Issues",
+          "value": 1,
+          "active": true,
+          "configurationId": 91,
+          "configurationName": "Churn Threat Risk",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Missing Critical Features",
+          "value": 2,
+          "active": true,
+          "configurationId": 91,
+          "configurationName": "Churn Threat Risk",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Recurring Bugs",
+          "value": 10,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Data Trust Concerns",
+          "value": 11,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Unmet Feature Requests",
+          "value": 12,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Support Delays",
+          "value": 13,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Outages and Downtime",
+          "value": 14,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Downtime & Reliability Issues",
+          "value": 15,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Support Delays",
+          "value": 16,
+          "active": true,
+          "configurationId": 10,
+          "configurationName": "Escalations",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "AI Project Planning",
+          "value": 117,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Predictive Risk & Health Scoring",
+          "value": 118,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Automated Status & Summary Generation",
+          "value": 119,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Intelligent Task Assignment",
+          "value": 120,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Resource Forecasting with AI",
+          "value": 121,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Conversational/Chatbot Interface",
+          "value": 122,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Generative Content & Documentation",
+          "value": 123,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "AI-Powered Integrations & API",
+          "value": 124,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Bring-Your-Own-Model Support",
+          "value": 125,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Competitive Parity AI Feature",
+          "value": 126,
+          "active": true,
+          "configurationId": 86,
+          "configurationName": "Requesting AI Roadmap/Feature Request",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Pricing Pressure",
+          "value": 127,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Missing Critical Features",
+          "value": 128,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Superior Competitor Integration",
+          "value": 129,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Security & Compliance Concerns",
+          "value": 130,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Scalability Requirements",
+          "value": 131,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Implementation Speed Demands",
+          "value": 132,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Vendor Consolidation Initiative",
+          "value": 133,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Executive Strategy Shift",
+          "value": 134,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "User Adoption Challenges",
+          "value": 135,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Negative Past Experience",
+          "value": 136,
+          "active": true,
+          "configurationId": 87,
+          "configurationName": "Concerning",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Feature Breakage",
+          "value": 17,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Integration failures",
+          "value": 18,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Performance Issues",
+          "value": 19,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "UI glitches",
+          "value": 20,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Unexpected behavior",
+          "value": 21,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Authentication issues",
+          "value": 22,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Data Sync Issues",
+          "value": 23,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Security vulnerabilities",
+          "value": 24,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "tahseen",
+          "value": 25,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "check",
+          "value": 26,
+          "active": true,
+          "configurationId": 11,
+          "configurationName": "Bugs",
+          "configurationType": "RISK"
+        },
+        {
+          "label": " Poor ROI",
+          "value": 27,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Competitive Alternatives",
+          "value": 28,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Pricing Concerns",
+          "value": 29,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Product Limitations",
+          "value": 30,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Lack of Customization",
+          "value": 31,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Poor Support Experience",
+          "value": 32,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": " Internal Budget Cuts",
+          "value": 33,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Leadership Pushback",
+          "value": 34,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Low Adoption",
+          "value": 35,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Frequent Service Disruptions",
+          "value": 36,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Performance or slowness",
+          "value": 37,
+          "active": true,
+          "configurationId": 12,
+          "configurationName": "Churn Threat",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Team growth",
+          "value": 38,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Increased product adoption",
+          "value": 39,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "New department onboarding",
+          "value": 40,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Need for additional licenses",
+          "value": 41,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Interest in premium features",
+          "value": 42,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Scaling business operations",
+          "value": 43,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Integration expansion",
+          "value": 44,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Security and compliance upgrades",
+          "value": 45,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Global or regional expansion",
+          "value": 46,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Professional services or training needs",
+          "value": 47,
+          "active": true,
+          "configurationId": 13,
+          "configurationName": "Expansion Opportunity",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Missing functionality",
+          "value": 48,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Usability improvements",
+          "value": 49,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Customization needs",
+          "value": 50,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Integration requests",
+          "value": 51,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Automation needs",
+          "value": 52,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Reporting enhancements",
+          "value": 53,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Performance improvements",
+          "value": 54,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Security & compliance requirements",
+          "value": 55,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Scalability needs",
+          "value": 56,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Multi-language or regional support",
+          "value": 57,
+          "active": true,
+          "configurationId": 14,
+          "configurationName": "Feature Requests",
+          "configurationType": "OPERATIONAL"
+        },
+        {
+          "label": "Migration delays",
+          "value": 58,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Bugs and technical issues",
+          "value": 59,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Performance slowness",
+          "value": 60,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Missing features",
+          "value": 61,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Integration failures",
+          "value": 62,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Security & compliance concerns",
+          "value": 63,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Downtime & reliability issues",
+          "value": 64,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Poor support experience",
+          "value": 65,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Unexpected costs or billing frustrations",
+          "value": 66,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Unmet expectations",
+          "value": 67,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Unfulfilled Commitments",
+          "value": 68,
+          "active": true,
+          "configurationId": 15,
+          "configurationName": "Poor Sentiment",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Improved efficiency",
+          "value": 69,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Seamless onboarding",
+          "value": 70,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Strong customer support",
+          "value": 71,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "High reliability and uptime",
+          "value": 72,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Intuitive UI/UX and product",
+          "value": 73,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Time savings through automation",
+          "value": 74,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Business growth impact",
+          "value": 75,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Competitive advantage over alternatives",
+          "value": 76,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Cost savings",
+          "value": 77,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Better collaboration and team adoption",
+          "value": 78,
+          "active": true,
+          "configurationId": 16,
+          "configurationName": "Testimonial",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "AI-Powered Capability",
+          "value": 102,
+          "active": true,
+          "configurationId": 83,
+          "configurationName": "Cutting Edge",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Advanced Automation",
+          "value": 103,
+          "active": true,
+          "configurationId": 83,
+          "configurationName": "Cutting Edge",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Predictive / Prescriptive Analytics",
+          "value": 104,
+          "active": true,
+          "configurationId": 83,
+          "configurationName": "Cutting Edge",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Early Access / Beta Program",
+          "value": 105,
+          "active": true,
+          "configurationId": 83,
+          "configurationName": "Cutting Edge",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Innovation Co-Development",
+          "value": 106,
+          "active": true,
+          "configurationId": 83,
+          "configurationName": "Cutting Edge",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Competitive Innovation Benchmark",
+          "value": 107,
+          "active": true,
+          "configurationId": 83,
+          "configurationName": "Cutting Edge",
+          "configurationType": "OPPORTUNITY"
+        },
+        {
+          "label": "Budget Cuts",
+          "value": 108,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Low User Adoption",
+          "value": 109,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Workforce Reduction",
+          "value": 110,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Project Completion / Seasonal Usage",
+          "value": 111,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Tool Consolidation / Switching",
+          "value": 112,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Price Dissatisfaction",
+          "value": 113,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Over-Provisioned Licenses Discovered",
+          "value": 114,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "Business Contraction",
+          "value": 115,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        },
+        {
+          "label": "ROI Concerns",
+          "value": 116,
+          "active": true,
+          "configurationId": 85,
+          "configurationName": "License Downsizing Intent",
+          "configurationType": "RISK"
+        }
+      ],
+      "isMandatory": false
+    },
+    "rocksetField": {
+      "fieldId": 133750,
+      "fieldType": "NUM",
+      "fieldName": "NUM1",
+      "accountId": 109,
+      "objectType": "SIGNAL",
+      "sortFieldName": "NUM1Str",
+      "deleted": false
+    }
+  },
+  {
+    "fieldId": 1910584,
+    "fieldName": "Triggerpoint_1910584",
+    "fieldLabel": "Trigger point",
+    "fieldDefinition": "SINGLE_SELECT:TEXT",
+    "parentFieldName": "meta_data",
+    "objectType": "SIGNAL",
+    "objectSubType": "DEFAULT",
+    "description": "Trigger point for signal",
+    "userCreated": true,
+    "customField": true,
+    "rocksetField": {
+      "fieldId": 138493,
+      "fieldType": "STRING",
+      "fieldName": "STRING1",
+      "accountId": 109,
+      "objectType": "SIGNAL",
+      "deleted": false
+    }
+  }
+]

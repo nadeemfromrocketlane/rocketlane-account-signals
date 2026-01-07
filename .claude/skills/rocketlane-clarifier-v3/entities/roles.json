@@ -1,0 +1,10 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "RoleName",
+      "data_type": "string",
+      "description": "Role name used to define the role of a user",
+      "required": true
+    }
+  ]
+}

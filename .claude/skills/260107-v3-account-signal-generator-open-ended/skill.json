@@ -1,0 +1,19 @@
+{
+  "name": "260107-v3-account-signal-generator-open-ended",
+  "description": "Conversational signal generator that defines signals through dynamic questioning. Receives Rocketlane filter conditions from clarifier (orchestrated by CLAUDE.md). Outputs SKILL.md + filter.md. No example review - streamlined auto-generation.",
+  "version": "4.1.0",
+  "author": "Rocketlane Signals Team",
+  "tags": [
+    "signal-detection",
+    "conversation-design",
+    "dynamic-questioning",
+    "internal-checklist",
+    "requirements-gathering",
+    "tenant-specific",
+    "mcq-based",
+    "rocketlane-context",
+    "agent-orchestrated",
+    "filter-md",
+    "v4"
+  ]
+}

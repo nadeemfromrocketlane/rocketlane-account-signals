@@ -1,0 +1,50 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "AllocationId",
+      "data_type": "integer",
+      "description": "Unique identifier for the allocation",
+      "required": true
+    },
+    {
+      "field_name": "Project",
+      "data_type": "project",
+      "description": "Project for which the allocation is made",
+      "required": true
+    },
+    {
+      "field_name": "Assignee",
+      "data_type": "user|placeholder",
+      "description": "User or placeholder assigned to the allocation",
+      "required": true
+    },
+    {
+      "field_name": "StartDate",
+      "data_type": "date",
+      "description": "Start date of the allocation",
+      "required": true
+    },
+    {
+      "field_name": "DueDate",
+      "data_type": "date",
+      "description": "Due date of the allocation",
+      "required": true
+    },
+    {
+      "field_name": "MinutesPerDay",
+      "data_type": "integer",
+      "description": "Minutes allocated per day",
+      "required": true
+    },
+    {
+      "field_name": "Type",
+      "data_type": "enum",
+      "description": "Type of allocation",
+      "required": true,
+      "values": [
+        "soft",
+        "hard"
+      ]
+    }
+  ]
+}

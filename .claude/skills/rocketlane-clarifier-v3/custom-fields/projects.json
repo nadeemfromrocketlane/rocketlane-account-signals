@@ -1,0 +1,56 @@
+[
+  {
+    "fieldId": 1000,
+    "fieldLabel": "CSM",
+    "objectType": "PROJECT",
+    "fieldType": "SINGLE_USER"
+  },
+  {
+    "fieldId": 1001,
+    "fieldLabel": "ChatPlatform",
+    "objectType": "PROJECT",
+    "fieldType": "SINGLE_CHOICE",
+    "fieldOptions": [
+      {
+        "optionValue": 1,
+        "optionLabel": "Microsoft Teams"
+      },
+      {
+        "optionValue": 2,
+        "optionLabel": "Slack"
+      },
+      {
+        "optionValue": 3,
+        "optionLabel": "Webex"
+      },
+      {
+        "optionValue": 4,
+        "optionLabel": "None"
+      }
+    ]
+  },
+  {
+    "fieldId": 1002,
+    "fieldLabel": "CloseDate",
+    "objectType": "PROJECT",
+    "fieldType": "DATE"
+  },
+  {
+    "fieldId": 1003,
+    "fieldLabel": "ImplementationEngineer",
+    "objectType": "PROJECT",
+    "fieldType": "SINGLE_USER"
+  },
+  {
+    "fieldId": 1004,
+    "fieldLabel": "ImplementationFees",
+    "objectType": "PROJECT",
+    "fieldType": "NUMBER"
+  },
+  {
+    "fieldId": 1005,
+    "fieldLabel": "ImplementationManager",
+    "objectType": "PROJECT",
+    "fieldType": "SINGLE_USER"
+  }
+]

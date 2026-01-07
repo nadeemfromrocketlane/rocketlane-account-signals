@@ -1,0 +1,16 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "PlaceholderName",
+      "data_type": "string",
+      "description": "Name of the placeholder",
+      "required": true
+    },
+    {
+      "field_name": "Role",
+      "data_type": "role",
+      "description": "Role associated with this placeholder",
+      "required": true
+    }
+  ]
+}

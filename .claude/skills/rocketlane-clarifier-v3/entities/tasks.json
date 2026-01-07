@@ -1,0 +1,202 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "Project",
+      "data_type": "project",
+      "description": "Project this task belongs to",
+      "required": true
+    },
+    {
+      "field_name": "TaskId",
+      "data_type": "integer",
+      "description": "Unique identifier for the task",
+      "required": true
+    },
+    {
+      "field_name": "TaskName",
+      "data_type": "string",
+      "description": "Name of the task",
+      "required": true
+    },
+    {
+      "field_name": "Status",
+      "data_type": "enum",
+      "description": "Current status of the task",
+      "required": true,
+      "values": [
+        "To do",
+        "In progress",
+        "Completed",
+        "Blocked",
+        "Backlog",
+        "Feature Request",
+        "Won't Do"
+      ]
+    },
+    {
+      "field_name": "Phase",
+      "data_type": "phase",
+      "description": "Phase this task belongs to",
+      "required": false
+    },
+    {
+      "field_name": "Assignees",
+      "data_type": "array<user|placeholder>",
+      "description": "List of users and/or placeholders assigned to this task",
+      "required": false
+    },
+    {
+      "field_name": "Priority",
+      "data_type": "enum",
+      "description": "Priority level of the task",
+      "required": false,
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "field_name": "StartDate",
+      "data_type": "date",
+      "description": "Start date of the task",
+      "required": false
+    },
+    {
+      "field_name": "DueDate",
+      "data_type": "date",
+      "description": "Due date for task completion",
+      "required": false
+    },
+    {
+      "field_name": "EffortHours",
+      "data_type": "decimal",
+      "description": "Effort allocated for the task in hours",
+      "required": false
+    },
+    {
+      "field_name": "AssigneeEfforts",
+      "data_type": "array<object>",
+      "description": "List of assignees with their individual effort allocations in minutes (only applicable for Native and Partner users, not Customer users)",
+      "required": false,
+      "structure": {
+        "assignee": "user|placeholder",
+        "effort": "integer"
+      }
+    },
+    {
+      "field_name": "EffortMinutes",
+      "data_type": "integer",
+      "description": "Effort allocated for the task in minutes",
+      "required": false
+    },
+    {
+      "field_name": "HoursTracked",
+      "data_type": "decimal",
+      "description": "Hours tracked on the task",
+      "required": false
+    },
+    {
+      "field_name": "RemainingHours",
+      "data_type": "decimal",
+      "description": "Remaining hours for the task",
+      "required": false
+    },
+    {
+      "field_name": "Progress",
+      "data_type": "decimal",
+      "description": "Progress percentage of the task",
+      "required": false
+    },
+    {
+      "field_name": "AtRisk",
+      "data_type": "boolean",
+      "description": "Indicates if the task is at risk",
+      "required": false
+    },
+    {
+      "field_name": "ActualStartDate",
+      "data_type": "date",
+      "description": "Actual start date of the task",
+      "required": false
+    },
+    {
+      "field_name": "CompletedAt",
+      "data_type": "datetime",
+      "description": "Date and time when task was completed",
+      "required": false
+    },
+    {
+      "field_name": "Responsible",
+      "data_type": "user",
+      "description": "User responsible for the task",
+      "required": false
+    },
+    {
+      "field_name": "CreatedBy",
+      "data_type": "user",
+      "description": "User who created the task",
+      "required": false
+    },
+    {
+      "field_name": "CreatedAt",
+      "data_type": "date",
+      "description": "Date when task was created",
+      "required": false
+    },
+    {
+      "field_name": "Billable",
+      "data_type": "boolean",
+      "description": "Indicates if the task is billable",
+      "required": false
+    },
+    {
+      "field_name": "Category",
+      "data_type": "enum",
+      "description": "Category of the task",
+      "required": false,
+      "values": [
+        "Administrative",
+        "Agent Studio",
+        "Customer Meetings",
+        "Internal Cross-Functional Work",
+        "Internal Meetings",
+        "Moveworks Setup (Configuration)"
+      ]
+    },
+    {
+      "field_name": "DependentTasks",
+      "data_type": "array<task>",
+      "description": "List of tasks that depend on this task",
+      "required": false
+    },
+    {
+      "field_name": "ParentTask",
+      "data_type": "task",
+      "description": "Parent task if this is a subtask",
+      "required": false
+    },
+    {
+      "field_name": "TaskDescription",
+      "data_type": "string",
+      "description": "Description of the task",
+      "required": false
+    },
+    {
+      "field_name": "PrivateDescription",
+      "data_type": "string",
+      "description": "Private description of the task",
+      "required": false
+    },
+    {
+      "field_name": "Type",
+      "data_type": "enum",
+      "description": "Type of task visibility",
+      "required": false,
+      "values": [
+        "private",
+        "shared"
+      ]
+    }
+  ]
+}

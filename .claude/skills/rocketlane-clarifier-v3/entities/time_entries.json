@@ -1,0 +1,148 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "TimeEntryId",
+      "data_type": "integer",
+      "description": "Unique identifier for the time entry",
+      "required": true
+    },
+    {
+      "field_name": "Date",
+      "data_type": "date",
+      "description": "Date of the time entry",
+      "required": true
+    },
+    {
+      "field_name": "User",
+      "data_type": "user",
+      "description": "User who logged the time entry",
+      "required": true
+    },
+    {
+      "field_name": "Role",
+      "data_type": "role",
+      "description": "Role used for the time entry (can be different from user's current role)",
+      "required": true
+    },
+    {
+      "field_name": "Account",
+      "data_type": "account",
+      "description": "Account associated with the time entry",
+      "required": false
+    },
+    {
+      "field_name": "Project",
+      "data_type": "project",
+      "description": "Project associated with the time entry",
+      "required": false
+    },
+    {
+      "field_name": "Phase",
+      "data_type": "phase",
+      "description": "Phase associated with the time entry",
+      "required": false
+    },
+    {
+      "field_name": "Task",
+      "data_type": "task",
+      "description": "Task associated with the time entry",
+      "required": false
+    },
+    {
+      "field_name": "TrackedTime",
+      "data_type": "integer",
+      "description": "Actual tracked time in minutes",
+      "required": true
+    },
+    {
+      "field_name": "Billable",
+      "data_type": "boolean",
+      "description": "Indicates if the time entry is billable",
+      "required": true
+    },
+    {
+      "field_name": "Notes",
+      "data_type": "string",
+      "description": "Notes or description for the time entry",
+      "required": false
+    },
+    {
+      "field_name": "Approved",
+      "data_type": "boolean",
+      "description": "Indicates if the time entry is approved",
+      "required": true
+    },
+    {
+      "field_name": "SubmissionStatus",
+      "data_type": "enum",
+      "description": "Submission status of the time entry",
+      "required": true,
+      "values": [
+        "NOT_SUBMITTED",
+        "SUBMITTED",
+        "APPROVED",
+        "REJECTED"
+      ]
+    },
+    {
+      "field_name": "ApprovedBy",
+      "data_type": "user",
+      "description": "User who approved the time entry",
+      "required": false
+    },
+    {
+      "field_name": "ApprovedAt",
+      "data_type": "datetime",
+      "description": "Date and time when the time entry was approved",
+      "required": false
+    },
+    {
+      "field_name": "BillRateCurrency",
+      "data_type": "string",
+      "description": "Currency for the bill rate",
+      "required": false
+    },
+    {
+      "field_name": "BillRate",
+      "data_type": "decimal",
+      "description": "Bill rate for the time entry",
+      "required": false
+    },
+    {
+      "field_name": "CostRateCurrency",
+      "data_type": "string",
+      "description": "Currency for the cost rate",
+      "required": false
+    },
+    {
+      "field_name": "HourlyCostRate",
+      "data_type": "decimal",
+      "description": "Hourly cost rate for the time entry",
+      "required": false
+    },
+    {
+      "field_name": "LastUpdatedAt",
+      "data_type": "datetime",
+      "description": "Date and time when the time entry was last updated",
+      "required": false
+    },
+    {
+      "field_name": "LastUpdatedBy",
+      "data_type": "user",
+      "description": "User who last updated the time entry",
+      "required": false
+    },
+    {
+      "field_name": "Invoice",
+      "data_type": "invoice",
+      "description": "Invoice associated with the time entry",
+      "required": false
+    },
+    {
+      "field_name": "Invoiced",
+      "data_type": "boolean",
+      "description": "Indicates if the time entry has been invoiced",
+      "required": true
+    }
+  ]
+}

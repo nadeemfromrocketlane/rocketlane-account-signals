@@ -1,0 +1,56 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "PhaseId",
+      "data_type": "integer",
+      "description": "Unique identifier for the phase",
+      "required": true
+    },
+    {
+      "field_name": "PhaseName",
+      "data_type": "string",
+      "description": "Name of the phase",
+      "required": true
+    },
+    {
+      "field_name": "Project",
+      "data_type": "project",
+      "description": "Project this phase belongs to",
+      "required": true
+    },
+    {
+      "field_name": "StartDate",
+      "data_type": "date",
+      "description": "Start date of the phase",
+      "required": false
+    },
+    {
+      "field_name": "DueDate",
+      "data_type": "date",
+      "description": "Due date for phase completion",
+      "required": false
+    },
+    {
+      "field_name": "TotalEffort",
+      "data_type": "integer",
+      "description": "Total effort allocated for the phase in minutes",
+      "required": false
+    },
+    {
+      "field_name": "Assignees",
+      "data_type": "array<user|placeholder>",
+      "description": "List of users and/or placeholders assigned to this phase",
+      "required": false
+    },
+    {
+      "field_name": "AssigneeEfforts",
+      "data_type": "array<object>",
+      "description": "List of assignees with their individual effort allocations in minutes (only applicable for Native and Partner users, not Customer users)",
+      "required": false,
+      "structure": {
+        "assignee": "user|placeholder",
+        "effort": "integer"
+      }
+    }
+  ]
+}

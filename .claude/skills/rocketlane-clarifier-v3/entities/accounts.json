@@ -1,0 +1,100 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "CompanyId",
+      "data_type": "integer",
+      "description": "Unique identifier for the company/account",
+      "required": true
+    },
+    {
+      "field_name": "CompanyName",
+      "data_type": "string",
+      "description": "Name of the company/account",
+      "required": true
+    },
+    {
+      "field_name": "AccountOwner",
+      "data_type": "user",
+      "description": "User who owns this account",
+      "required": false
+    },
+    {
+      "field_name": "CompanyUrl",
+      "data_type": "string",
+      "description": "Website URL of the company",
+      "required": false
+    },
+    {
+      "field_name": "AnnualRevenue",
+      "data_type": "decimal",
+      "description": "Annual revenue of the company",
+      "required": false
+    },
+    {
+      "field_name": "LastActivityDate",
+      "data_type": "date",
+      "description": "Date of last activity on the account",
+      "required": false
+    },
+    {
+      "field_name": "LastMilestoneCsat",
+      "data_type": "decimal",
+      "description": "Last milestone CSAT score",
+      "required": false
+    },
+    {
+      "field_name": "CsatRating",
+      "data_type": "decimal",
+      "description": "Overall CSAT rating for the account",
+      "required": false
+    },
+    {
+      "field_name": "CustomerMembers",
+      "data_type": "array<user>",
+      "description": "List of customer members",
+      "required": false
+    },
+    {
+      "field_name": "TrackedMinutes",
+      "data_type": "decimal",
+      "description": "Total tracked minutes on the account",
+      "required": false
+    },
+    {
+      "field_name": "BillableMinutes",
+      "data_type": "decimal",
+      "description": "Total billable minutes on the account",
+      "required": false
+    },
+    {
+      "field_name": "ActualRevenue",
+      "data_type": "decimal",
+      "description": "Actual revenue from the account",
+      "required": false
+    },
+    {
+      "field_name": "ActualCost",
+      "data_type": "decimal",
+      "description": "Actual cost for the account",
+      "required": false
+    },
+    {
+      "field_name": "ActualProfit",
+      "data_type": "decimal",
+      "description": "Actual profit from the account",
+      "required": false
+    },
+    {
+      "field_name": "ActualMargin",
+      "data_type": "decimal",
+      "description": "Actual margin percentage for the account",
+      "required": false
+    },
+    {
+      "field_name": "AllocatedMinutes",
+      "data_type": "decimal",
+      "description": "Total allocated minutes for the account",
+      "required": false
+    }
+  ]
+}

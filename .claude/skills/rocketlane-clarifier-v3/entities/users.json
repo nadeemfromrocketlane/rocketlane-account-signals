@@ -1,0 +1,109 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "UserId",
+      "data_type": "integer",
+      "description": "Unique identifier for the user",
+      "required": true
+    },
+    {
+      "field_name": "UserStatus",
+      "data_type": "enum",
+      "description": "Current status of the user account",
+      "required": true,
+      "values": [
+        "ACTIVE",
+        "INACTIVE",
+        "INVITED"
+      ]
+    },
+    {
+      "field_name": "Name",
+      "data_type": "string",
+      "description": "Full name of the user",
+      "required": true
+    },
+    {
+      "field_name": "EmailId",
+      "data_type": "string",
+      "description": "Email address of the user",
+      "required": true
+    },
+    {
+      "field_name": "Role",
+      "data_type": "role",
+      "description": "Role assigned to the user",
+      "required": true
+    },
+    {
+      "field_name": "UserType",
+      "data_type": "enum",
+      "description": "Type of user",
+      "required": true,
+      "values": [
+        "Native",
+        "Customer",
+        "Partner"
+      ]
+    },
+    {
+      "field_name": "Account",
+      "data_type": "account",
+      "description": "Account associated with the user (required for Customer users)",
+      "required": false
+    },
+    {
+      "field_name": "PartnerCompany",
+      "data_type": "partner",
+      "description": "Partner company associated with the user (required for Partner users)",
+      "required": false
+    },
+    {
+      "field_name": "Permission",
+      "data_type": "enum",
+      "description": "Permission level for the user",
+      "required": false,
+      "values": [
+        "Account Admin",
+        "Super User",
+        "Collaborator"
+      ]
+    },
+    {
+      "field_name": "TimesheetApprover",
+      "data_type": "user",
+      "description": "User who approves this user's timesheet",
+      "required": false
+    },
+    {
+      "field_name": "WeeklyCapacity",
+      "data_type": "decimal",
+      "description": "Weekly working hours capacity",
+      "required": false
+    },
+    {
+      "field_name": "HourlyCostRate",
+      "data_type": "decimal",
+      "description": "Internal hourly cost rate",
+      "required": false
+    },
+    {
+      "field_name": "HourlyCostRateCurrency",
+      "data_type": "string",
+      "description": "Currency for the hourly cost rate",
+      "required": false
+    },
+    {
+      "field_name": "HolidayCalendar",
+      "data_type": "string",
+      "description": "Holiday calendar assigned to the user",
+      "required": false
+    },
+    {
+      "field_name": "Manager",
+      "data_type": "user",
+      "description": "Manager of this user",
+      "required": false
+    }
+  ]
+}

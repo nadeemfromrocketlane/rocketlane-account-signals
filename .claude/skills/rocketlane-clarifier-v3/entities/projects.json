@@ -1,0 +1,279 @@
+{
+  "standard_fields": [
+    {
+      "field_name": "ProjectId",
+      "data_type": "integer",
+      "description": "Unique identifier for the project",
+      "required": true
+    },
+    {
+      "field_name": "ProjectName",
+      "data_type": "string",
+      "description": "Name of the project",
+      "required": true
+    },
+    {
+      "field_name": "ProjectStatus",
+      "data_type": "enum",
+      "description": "Current status of the project",
+      "required": true,
+      "values": [
+        "In progress",
+        "Completed",
+        "On Hold",
+        "Cancelled",
+        "Proposed"
+      ]
+    },
+    {
+      "field_name": "CurrentPhases",
+      "data_type": "array<phase>",
+      "description": "Current phases of the project",
+      "required": false
+    },
+    {
+      "field_name": "Progress",
+      "data_type": "decimal",
+      "description": "Progress percentage of the project",
+      "required": false
+    },
+    {
+      "field_name": "DueDate",
+      "data_type": "date",
+      "description": "Due date for project completion",
+      "required": false
+    },
+    {
+      "field_name": "ProjectOwner",
+      "data_type": "user",
+      "description": "User who owns this project",
+      "required": true
+    },
+    {
+      "field_name": "StartDate",
+      "data_type": "date",
+      "description": "Project start date",
+      "required": false
+    },
+    {
+      "field_name": "CreatedOn",
+      "data_type": "date",
+      "description": "Date when project was created",
+      "required": false
+    },
+    {
+      "field_name": "CustomerMembersInvited",
+      "data_type": "integer",
+      "description": "Number of customer members invited",
+      "required": false
+    },
+    {
+      "field_name": "CustomerMembersAccepted",
+      "data_type": "integer",
+      "description": "Number of customer members who accepted",
+      "required": false
+    },
+    {
+      "field_name": "ProjectBudget",
+      "data_type": "decimal",
+      "description": "Total budget for the project in project currency",
+      "required": false
+    },
+    {
+      "field_name": "FinancialContractType",
+      "data_type": "enum",
+      "description": "Type of financial contract",
+      "required": true,
+      "values": [
+        "FIXED_FEE",
+        "TIME_AND_MATERIAL",
+        "SUBSCRIPTION",
+        "NON_BILLABLE"
+      ]
+    },
+    {
+      "field_name": "EstimateAtCompletion",
+      "data_type": "decimal",
+      "description": "Estimated value at project completion",
+      "required": false
+    },
+    {
+      "field_name": "EstimateToComplete",
+      "data_type": "decimal",
+      "description": "Estimated value to complete the project",
+      "required": false
+    },
+    {
+      "field_name": "ProjectRevenue",
+      "data_type": "decimal",
+      "description": "Total revenue from the project in project currency",
+      "required": false
+    },
+    {
+      "field_name": "ProjectCost",
+      "data_type": "decimal",
+      "description": "Total cost of the project in project currency",
+      "required": false
+    },
+    {
+      "field_name": "ProjectProfit",
+      "data_type": "decimal",
+      "description": "Profit from the project in project currency",
+      "required": false
+    },
+    {
+      "field_name": "ProjectProfitMargin",
+      "data_type": "decimal",
+      "description": "Profit margin percentage",
+      "required": false
+    },
+    {
+      "field_name": "LastProjectUpdatePublished",
+      "data_type": "datetime",
+      "description": "Date and time of last project update",
+      "required": false
+    },
+    {
+      "field_name": "ProjectAge",
+      "data_type": "integer",
+      "description": "Age of the project in days",
+      "required": false
+    },
+    {
+      "field_name": "PlannedDuration",
+      "data_type": "integer",
+      "description": "Planned duration in days",
+      "required": false
+    },
+    {
+      "field_name": "RevenueRecognitionType",
+      "data_type": "enum",
+      "description": "Type of revenue recognition",
+      "required": false,
+      "values": [
+        "TRACKED_HOURS_BY_PROJECT_HOURS",
+        "ALL_TRACKED_HOURS",
+        "TRACKED_HOURS_BY_PERIOD_HOURS"
+      ]
+    },
+    {
+      "field_name": "PercentageBudgetConsumed",
+      "data_type": "decimal",
+      "description": "Percentage of budget consumed",
+      "required": false
+    },
+    {
+      "field_name": "subscriptionFrequency",
+      "data_type": "enum",
+      "description": "Frequency of subscription",
+      "required": false,
+      "values": [
+        "MONTHLY",
+        "QUARTERLY",
+        "YEARLY"
+      ]
+    },
+    {
+      "field_name": "CurrentPeriodNumber",
+      "data_type": "integer",
+      "description": "Current period number",
+      "required": false
+    },
+    {
+      "field_name": "CurrentPeriodStartDate",
+      "data_type": "date",
+      "description": "Start date of current period",
+      "required": false
+    },
+    {
+      "field_name": "CurrentPeriodEndDate",
+      "data_type": "date",
+      "description": "End date of current period",
+      "required": false
+    },
+    {
+      "field_name": "PeriodBudget",
+      "data_type": "decimal",
+      "description": "Budget for the current period in project currency",
+      "required": false
+    },
+    {
+      "field_name": "PeriodHours",
+      "data_type": "decimal",
+      "description": "Hours allocated for the period",
+      "required": false
+    },
+    {
+      "field_name": "CurrentPeriodRevenue",
+      "data_type": "decimal",
+      "description": "Revenue for the current period in project currency",
+      "required": false
+    },
+    {
+      "field_name": "CurrentPeriodTrackedHours",
+      "data_type": "decimal",
+      "description": "Tracked hours in current period",
+      "required": false
+    },
+    {
+      "field_name": "ProjectTrackedHours",
+      "data_type": "decimal",
+      "description": "Total tracked hours for the project",
+      "required": false
+    },
+    {
+      "field_name": "ProjectBudgetedHours",
+      "data_type": "decimal",
+      "description": "Total budgeted hours for the project",
+      "required": false
+    },
+    {
+      "field_name": "ProjectRemainingHours",
+      "data_type": "decimal",
+      "description": "Remaining hours for the project",
+      "required": false
+    },
+    {
+      "field_name": "ProjectAllocatedHours",
+      "data_type": "decimal",
+      "description": "Allocated hours for the project",
+      "required": false
+    },
+    {
+      "field_name": "PercentageBudgetedHoursConsumed",
+      "data_type": "decimal",
+      "description": "Percentage of budgeted hours consumed",
+      "required": false
+    },
+    {
+      "field_name": "Template",
+      "data_type": "template",
+      "description": "Template used for the project",
+      "required": false
+    },
+    {
+      "field_name": "Account",
+      "data_type": "account",
+      "description": "Account associated with the project",
+      "required": false
+    },
+    {
+      "field_name": "TeamMembers",
+      "data_type": "array<user|placeholder>",
+      "description": "List of team members (users and/or placeholders) on the project",
+      "required": false
+    },
+    {
+      "field_name": "Partners",
+      "data_type": "partner",
+      "description": "Partner organization associated with the project",
+      "required": false
+    },
+    {
+      "field_name": "Currency",
+      "data_type": "string",
+      "description": "Currency used for the project",
+      "required": false
+    }
+  ]
+}

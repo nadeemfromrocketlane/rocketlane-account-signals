@@ -1,0 +1,64 @@
+[
+  {
+    "fieldId": 1000,
+    "fieldLabel": "SfdcAccountId",
+    "objectType": "ACCOUNT",
+    "fieldType": "TEXT"
+  },
+  {
+    "fieldId": 1001,
+    "fieldLabel": "Csm",
+    "objectType": "ACCOUNT",
+    "fieldType": "SINGLE_USER"
+  },
+  {
+    "fieldId": 1002,
+    "fieldLabel": "WorldRegion",
+    "objectType": "ACCOUNT",
+    "fieldType": "SINGLE_CHOICE",
+    "fieldOptions": [
+      {
+        "optionValue": 1,
+        "optionLabel": "AMER"
+      },
+      {
+        "optionValue": 2,
+        "optionLabel": "EMEA"
+      },
+      {
+        "optionValue": 3,
+        "optionLabel": "APAC"
+      }
+    ]
+  },
+  {
+    "fieldId": 1003,
+    "fieldLabel": "NewLogoDate",
+    "objectType": "ACCOUNT",
+    "fieldType": "DATE"
+  },
+  {
+    "fieldId": 1004,
+    "fieldLabel": "SolutionsEngineer",
+    "objectType": "ACCOUNT",
+    "fieldType": "SINGLE_USER"
+  },
+  {
+    "fieldId": 1005,
+    "fieldLabel": "CustomerType",
+    "objectType": "ACCOUNT",
+    "fieldType": "TEXT"
+  },
+  {
+    "fieldId": 1006,
+    "fieldLabel": "AgentStudioCasesInDevelopment",
+    "objectType": "ACCOUNT",
+    "fieldType": "NUMBER"
+  },
+  {
+    "fieldId": 1007,
+    "fieldLabel": "AgentStudioCasesLaunched",
+    "objectType": "ACCOUNT",
+    "fieldType": "NUMBER"
+  }
+]

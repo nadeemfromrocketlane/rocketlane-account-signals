@@ -1,0 +1,22 @@
+[
+  {
+    "fieldId": 1000,
+    "fieldLabel": "Region",
+    "objectType": "USER",
+    "fieldType": "SINGLE_CHOICE",
+    "fieldOptions": [
+      {
+        "optionValue": 1,
+        "optionLabel": "AMER"
+      },
+      {
+        "optionValue": 2,
+        "optionLabel": "EMEA"
+      },
+      {
+        "optionValue": 3,
+        "optionLabel": "APAC"
+      }
+    ]
+  }
+]

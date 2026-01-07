@@ -1,0 +1,62 @@
+[
+  {
+    "fieldId": 1000,
+    "fieldLabel": "Category",
+    "objectType": "TIME_ENTRY",
+    "fieldType": "SINGLE_CHOICE",
+    "fieldOptions": [
+      {
+        "optionValue": 1,
+        "optionLabel": "Ad-hoc Customer Meetings (External)"
+      },
+      {
+        "optionValue": 2,
+        "optionLabel": "Administrative"
+      },
+      {
+        "optionValue": 3,
+        "optionLabel": "Agent Studio"
+      },
+      {
+        "optionValue": 4,
+        "optionLabel": "Customer Meetings"
+      },
+      {
+        "optionValue": 5,
+        "optionLabel": "DevRel: Community, Webinar, Documentation"
+      },
+      {
+        "optionValue": 6,
+        "optionLabel": "Internal Cross-Functional Work"
+      },
+      {
+        "optionValue": 7,
+        "optionLabel": "Internal Meetings"
+      },
+      {
+        "optionValue": 8,
+        "optionLabel": "Moveworks Setup (Configuration)"
+      },
+      {
+        "optionValue": 9,
+        "optionLabel": "Other (Self Development / Recruiting/ Interviewing /Hiring)"
+      },
+      {
+        "optionValue": 10,
+        "optionLabel": "PTO/ Vacation / Company Holiday / Sick"
+      },
+      {
+        "optionValue": 11,
+        "optionLabel": "Team Meetings (weeklies, all hands, etc.)"
+      },
+      {
+        "optionValue": 12,
+        "optionLabel": "Troubleshooting (new MW Setup feature)"
+      },
+      {
+        "optionValue": 13,
+        "optionLabel": "Troubleshooting / Helping Support "
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "description": "Skills library for resource matching. Skills are assigned to users with proficiency levels and used to find the right people for projects.",
+  "skill_types": [
+    {
+      "type": "RATING",
+      "description": "Numeric rating scale (e.g., 1-5 stars)",
+      "example_values": [1, 2, 3, 4, 5]
+    },
+    {
+      "type": "LEVEL",
+      "description": "Proficiency levels",
+      "example_values": ["Beginner", "Intermediate", "Expert"]
+    },
+    {
+      "type": "YES_NO",
+      "description": "Binary - has skill or not",
+      "example_values": [true, false]
+    }
+  ],
+  "skill_definition": {
+    "skill_name": "Name of the skill (e.g., JavaScript, Salesforce, Project Management)",
+    "skill_type": "One of: RATING, LEVEL, YES_NO",
+    "section": "Optional grouping (e.g., Technical Skills, Soft Skills)",
+    "description": "Optional description of the skill",
+    "associated_roles": "Roles that typically require this skill"
+  },
+  "usage": {
+    "defined_in": "Settings > Fields > Skills",
+    "assigned_to": ["users", "placeholders"],
+    "required_by": ["projects", "placeholders"],
+    "used_in": ["Resource Management", "Resource AI", "Skills Matrix", "Find Availability"]
+  },
+  "data_location": {
+    "skill_values": "Users.csv - each skill appears as a column with the user's proficiency value",
+    "example_columns": ["JavaScript", "Salesforce", "Project Management"]
+  },
+  "notes": [
+    "Skills are customer-specific - each Rocketlane account defines their own skill library",
+    "Skills can be grouped into sections (e.g., Technical Skills, Soft Skills)",
+    "Skills can be associated with roles - when a role is assigned, associated skills auto-populate",
+    "Resource AI uses skills to recommend team members for projects"
+  ]
+}

@@ -1,0 +1,111 @@
+# Rocketlane Signals - Agent Instructions
+
+## Project Overview
+
+This project contains skills for detecting and generating account signals from customer transcripts. Signals identify important patterns like churn threats, expansion opportunities, escalations, and feature requests.
+
+---
+
+## Multi-Skill Workflows
+
+### Signal Creation Workflow
+
+When the user asks to create an account signal (e.g., "create a churn threat signal for Zenoti", "create an expansion signal for Chargebee"), execute this workflow:
+
+**Step 1: Gather Rocketlane Context (Clarifier)**
+
+First, use the `rocketlane-clarifier-v3` skill to gather account/project filter conditions.
+
+Prompt the clarifier with:
+```
+"I'm creating a '{signal_name}' signal. Help me clarify which Rocketlane
+accounts/projects this signal should apply to.
+
+Ask about:
+- Account filters (ARR thresholds, regions, tiers, CSAT scores)
+- Project filters (status, budget consumption, contract type)
+- Any exclusions (internal accounts, specific customer types)
+
+If the user says 'all accounts' or 'no filters', confirm and proceed."
+```
+
+The clarifier will:
+- Ask the user questions about filtering conditions
+- Validate field names against Rocketlane entities
+- Handle currency clarification if needed
+- Return structured plain-language conditions
+
+**Step 2: Define the Signal (Signal Generator)**
+
+Once the clarifier returns filter conditions, IMMEDIATELY continue with the `260107-v3-account-signal-generator-open-ended` skill.
+
+- Pass the filter conditions to the signal generator
+- Say: "Got it! Now let's define what '{signal_name}' means for {tenant}."
+- Continue with signal definition questions (scenarios, reason codes, etc.)
+
+**Step 3: Generate Output**
+
+The signal generator produces:
+- `SKILL.md` - Signal detection instructions
+- `filter.md` - Rocketlane applicability conditions (from clarifier output)
+
+---
+
+## Seamless Transitions
+
+When executing multi-skill workflows:
+
+1. **Do NOT wait for user input between skills** - transitions should be automatic
+2. **Do NOT ask "should I continue?"** - just proceed to the next step
+3. **Make it feel like one conversation** - the user should not notice skill boundaries
+4. **Preserve context** - pass relevant information from one skill to the next
+
+**Example flow:**
+```
+User: "Create a churn threat signal for Chargebee"
+
+[Clarifier runs - asks about ARR, regions, etc.]
+User answers clarifier questions...
+
+[Seamless transition]
+Agent: "Got it! Now let's define what 'churn threat' means for Chargebee."
+
+[Signal Generator runs - asks about scenarios, reason codes, etc.]
+User answers signal definition questions...
+
+[Generation]
+Agent: "I've created the signal detection skill..."
+```
+
+---
+
+## Available Skills
+
+### Signal Detection Skills
+- `signal-detection-skill-*` - Detect specific signals in transcripts
+
+### Signal Generation
+- `260107-v3-account-signal-generator-open-ended` - Create new signal detection skills
+- `signal-meta-prompt-generator` - Generate signal detection instructions
+
+### Clarification
+- `rocketlane-clarifier-v3` - Clarify Rocketlane entity filters and conditions
+
+### Multi-Signal Detection
+- `signal-multi-detector` - Detect all signals in a transcript
+
+---
+
+## Conventions
+
+### Signal Naming
+- Signal detection skills: `signal-detection-skill-{signal-name}`
+- Output directory: `.claude/skills/signal-detection-skill-{signal-name}/`
+
+### Output Files
+When creating signals, always generate both:
+1. `SKILL.md` - Detection instructions
+2. `filter.md` - Rocketlane applicability conditions
+
+### Filter Format
+The `filter.md` should be plain text markdown describing conditions in natural language. A downstream agent will convert this to structured conditions.
